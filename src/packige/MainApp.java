@@ -33,10 +33,15 @@ public class MainApp {
 		  System . out . println (" === Book 1 after price update === ") ;
 		  book1 . displayInfo () ;
 		 
-		  // F. Try to access a private field directly ( UNCOMMENT TO SEE ERROR )
+	
+		//  Task 2
+		  Book book3 = new Book();
+		  book3.setTitle("Atomic Habits");
+		  book3.setAuthor("James Clear");
+		  book3.setPrice(2500.0);
+		  book3.setYear(2018);
 
-		 // book1 . price = -5.0; // Compile error : price has private access in Book
+		  System.out.println("=== Book 3 (My Favorite) ===");
+		  book3.displayInfo();
 
-		  }
-		  
-		 }
+		  }}
