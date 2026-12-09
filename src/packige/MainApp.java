@@ -43,5 +43,13 @@ public class MainApp {
 
 		  System.out.println("=== Book 3 (My Favorite) ===");
 		  book3.displayInfo();
+		  
+
+		//  Task 3
+		// book1.title = "Hacked!";
+		// Explanation: This compile-time error is a feature, not a bug.
+		// Because 'title' is private, encapsulation protects the object's internal data
+		// from unauthorized or invalid external modifications, forcing access through setters.
+
 
 		  }}
