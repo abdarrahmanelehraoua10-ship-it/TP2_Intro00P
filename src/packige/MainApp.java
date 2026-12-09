@@ -52,4 +52,9 @@ public class MainApp {
 		// from unauthorized or invalid external modifications, forcing access through setters.
 
 
+		//  Task 4
+		book2.setPrice(3999.0);
+		System.out.println("=== Book 2 after price update ===");
+		book2.displayInfo();
+
 		  }}
