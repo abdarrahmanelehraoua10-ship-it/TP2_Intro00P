@@ -56,5 +56,17 @@ public class MainApp {
 		book2.setPrice(3999.0);
 		System.out.println("=== Book 2 after price update ===");
 		book2.displayInfo();
+        
+		
 
+		// === Task 5: Read All Values via Getters ===
+		System.out.println("My favorite book:");
+		System.out.println("  Title  -> " + book3.getTitle());
+		System.out.println("  Author -> " + book3.getAuthor());
+		System.out.println("  Price  -> " + book3.getPrice() + " DA");
+		System.out.println("  Year   -> " + book3.getYear());
+
+		// Practical benefit of getters: They give us control over how data is formatted
+		// or returned, allow adding validation/logic later without breaking external code,
+		// and separate the internal data representation from the public interface.
 		  }}
